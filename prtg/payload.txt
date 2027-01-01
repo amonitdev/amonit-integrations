@@ -1,0 +1,1 @@
+sensorid=%sensorid&status=%status&device=%device&name=%name&host=%host&group=%group&probe=%probe&link=%linksensor&message=%message
